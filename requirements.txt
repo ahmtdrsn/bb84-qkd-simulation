@@ -1,0 +1,10 @@
+qiskit==2.4.1
+qiskit-aer==0.17.2
+numpy>=1.26
+matplotlib>=3.8
+scipy>=1.11
+pylatexenc>=2.10
+# Notebook execution (optional, only needed to re-run bb84_qkd_project.ipynb)
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.0
